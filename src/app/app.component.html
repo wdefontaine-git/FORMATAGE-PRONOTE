@@ -1,0 +1,126 @@
+<div class="container">
+  <h1>
+    Créez et Importez un QCM en 5 Minutes avec ChatGPT - Guide Rapide pour
+    Pronote & Moodle
+  </h1>
+  <ul>
+    <li>
+      <strong>Etape 1 : </strong> Créer le QCM avec ChatGPT (il faut juste posséder un compte, gratuit ou non)
+       <a
+        href="https://chat.openai.com/g/g-jR6lVcd0F-creation-d-un-qcm"
+        target="_blank"
+        class="button-link"
+        >Utiliser mon GPT personnalisé</a
+      >  OU 
+      <button (click)="copierTexte()">Copier ces instructions dans votre ChatGPT</button>
+    </li>
+    <li>
+      <strong>Etape 2 : </strong> Coller le texte fourni par ChatGPT ci dessous
+ 
+  <img 
+    src="..\assets\copier-ChatGPT.png" 
+    alt="Icône Copier ChatGPT" 
+    style="width: 150px; height: auto; margin-top: 10px;" 
+  />
+    </li>
+  </ul>
+</div>
+
+<br />
+<br />
+<form [formGroup]="monFormulaire">
+  <div class="intitule-container">
+    <div>
+      <label for="name">Nom du QCM : (facultatif)</label>
+      <input type="text" id="name" formControlName="name" placeholder="" />
+    </div>
+    <div>
+      <label for="niveau">Niveau : (facultatif)</label>
+      <input
+        type="text"
+        id="niveau"
+        formControlName="niveau"
+        placeholder="Doit correspondre à un intitulé dans Pronote"
+      />
+    </div>
+    <div>
+      <label for="matiere">Matière : (facultatif)</label>
+      <input
+        type="text"
+        id="matiere"
+        formControlName="matiere"
+        placeholder="Doit correspondre à un intitulé dans Pronote"
+      />
+    </div>
+    <p>Nombre de questions détectées : {{ controlNombreQuestions }}</p>
+    <p>Nombre de réponses détectées : {{ controlNombreReponses }}</p>
+
+  </div>
+  <br />
+  <div class="textarea-container">
+    <textarea
+    formControlName="userText"
+    class="textAreaAdapte"
+    [placeholder]="placeholderText"
+  ></textarea>
+    <button type="button" class="effacer-button" (click)="effacerUserText()">
+      Effacer
+    </button>
+  </div>
+</form>
+
+<br />
+<strong>Etape 3 : </strong>
+
+  Cliquez sur le bouton ci-dessous pour déclencher le téléchargement du fichier 
+  <code>QCM.xml</code>. Le fichier sera enregistré automatiquement dans votre dossier 
+  <strong>Téléchargements</strong>.
+<br>
+<button (click)="downloadQCMFile()">Cliquer pour télécharger QCM.xml</button>
+<br><br>
+  Une fois le fichier téléchargé, vous devrez l'importer dans l'application de votre choix :
+
+<ul>
+  <li>
+    <strong>Se connecter à Pronote en ligne :</strong> Ouvrez l'interface <em>Outils pédagogiques</em>, puis accédez à 
+    <em>QCM</em>, sélectionnez <strong>Importer des QCM</strong> et choisir <em>depuis des fichiers XML</em>. Recherchez le fichier 
+    téléchargé dans le dossier <strong>Téléchargements</strong>. Note : le fichier peut 
+    apparaître sous le nom <code>QCM(n).xml</code> (où <code>n</code> est un numéro généré).
+  </li>
+  <br>
+  <li>
+    <strong>Pour Moodle :</strong> (À tester) Importez le fichier comme ressource ou activité QCM selon 
+    les options disponibles dans votre plateforme Moodle.
+  </li>
+</ul>
+
+<div class="youtube-frame-container">
+  <iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/kcQje_5GpKU?si=WDxXqBgPfQaPBlEz"
+    title="YouTube video player"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen
+  ></iframe>
+</div>
+<!-- <br />
+<p>Texte formaté :</p>
+<pre>{{ formattedText }}</pre> -->
+
+<footer class="footer">
+  Créé par Renaud Hennino. Contactez-moi à
+  <a href="mailto:renaud.hennino@ac-grenoble.fr" target="_blank">
+    renaud.hennino&#64;ac-grenoble.fr
+  </a>
+  <br />
+  Remerciements à Yoann Morel pour son site 
+  <a href="https://xymaths.fr/Informatique-Programmation/html-css/ecrire-maths-fractions.php" target="_blank">
+    xymaths.fr
+  </a>, qui a grandement facilité la gestion des formules mathématiques.
+  <br />
+  <span class="update-date">Dernière mise à jour : 27 décembre 2024</span>
+</footer>
+

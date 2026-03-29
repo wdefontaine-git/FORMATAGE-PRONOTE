@@ -1,0 +1,151 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background-color: #f4f4f4; /* Couleur de fond légère pour le confort visuel */
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+p {
+    line-height: 1.6;
+}
+
+a {
+    color: #007bff; /* Bleu Bootstrap pour les liens */
+    text-decoration: none; /* Suppression du soulignement */
+}
+
+a:hover {
+    text-decoration: underline; /* Ajout d'un soulignement au survol pour une meilleure visibilité */
+}
+
+button {
+    background-color: #007bff; /* Bleu Bootstrap pour les boutons */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px; /* Espacement entre les boutons */
+}
+
+button:hover {
+    background-color: #0056b3; /* Assombrir le bouton au survol */
+}
+
+/* Styles spécifiques au formulaire */
+form {
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+form div {
+    margin-bottom: 10px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="text"] {
+    width: 300px; /* Permet aux champs de texte de prendre toute la largeur disponible */
+    padding: 8px;
+    margin-bottom: 10px; /* Espacement entre les champs */
+    border-radius: 4px;
+    border: 1px solid #ccc; /* Bordure légère pour les champs de texte */
+}
+
+.textAreaAdapte {
+    width: 100%; /* Utilise 100% de la largeur de son conteneur */
+    height: 300px; /* Hauteur ajustée pour s'intégrer mieux visuellement */
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px; /* Espacement avant le bouton */
+}
+
+.footer {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+}
+
+.footer .update-date {
+    font-style: italic;
+    color: gray;
+  }
+
+.button-link {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    background-color: #007bff;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+.button-link:hover {
+    background-color: #0056b3;
+}
+.effacer-button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    background-color: #dc3545;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+    align-self: flex-end;
+}
+.effacer-button:hover {
+    background-color: #c82333;
+}
+.textarea-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+}
+.youtube-frame-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+.intitule-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+@media (max-width: 1100px) {
+    .intitule-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .intitule-container > div {
+        width: 100%;
+    }
+}
